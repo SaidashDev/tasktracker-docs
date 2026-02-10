@@ -1,17 +1,20 @@
-# Welcome to MkDocs
+# Документация TaskTracker
 
-For full documentation visit [mkdocs.org](https://www.mkdocs.org).
+TaskTracker — учебный проект системы управления задачами. Здесь собраны:
 
-## Commands
+- Руководство пользователя (как работать с задачами)
+- Справочник API (как автоматизировать операции)
+- Инструкции для разработчиков (как запустить документацию локально)
 
-* `mkdocs new [dir-name]` - Create a new project.
-* `mkdocs serve` - Start the live-reloading docs server.
-* `mkdocs build` - Build the documentation site.
-* `mkdocs -h` - Print help message and exit.
+## Быстрые ссылки
 
-## Project layout
+- [Быстрый старт](user-guide/quick-start.md)
+- [Работа с задачами](user-guide/tasks.md)
+- [Обзор API](api/overview.md)
+- [Установка для разработки](dev/setup.md)
 
-    mkdocs.yml    # The configuration file.
-    docs/
-        index.md  # The documentation homepage.
-        ...       # Other markdown pages, images and other files.
+## Термины
+
+- **Задача** — элемент работы (тикет), который можно назначить исполнителю.
+- **Статус** — состояние задачи (например: новая, в работе, готово).
+- **Проект** — набор задач в рамках одной цели.
